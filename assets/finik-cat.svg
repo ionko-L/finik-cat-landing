@@ -1,0 +1,38 @@
+<svg width="980" height="760" viewBox="0 0 980 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Рыжий кот Финик на подоконнике</title>
+  <desc id="desc">Иллюстрация рыжего кота у окна в лучах рассвета.</desc>
+  <rect x="118" y="102" width="724" height="504" rx="34" fill="#F7EDDB"/>
+  <path d="M118 286H842" stroke="#315C67" stroke-width="18" stroke-linecap="round"/>
+  <path d="M484 102V606" stroke="#315C67" stroke-width="18" stroke-linecap="round"/>
+  <path d="M170 154H432V246H170V154Z" fill="#F5B642" fill-opacity=".35"/>
+  <path d="M536 154H790V246H536V154Z" fill="#F5B642" fill-opacity=".22"/>
+  <path d="M170 334H432V554H170V334Z" fill="#C85F20" fill-opacity=".13"/>
+  <path d="M536 334H790V554H536V334Z" fill="#315C67" fill-opacity=".12"/>
+  <path d="M92 594H888C921.137 594 948 620.863 948 654V686H32V654C32 620.863 58.8629 594 92 594Z" fill="#803A19"/>
+  <path d="M177 639C300 616 416 615 525 638C630 660 726 660 841 636" stroke="#F5B642" stroke-width="12" stroke-linecap="round" opacity=".48"/>
+  <path d="M296 446C300 349 357 285 455 274C564 262 640 319 666 418C706 432 732 469 732 516C732 588 673 638 574 638H421C328 638 279 591 284 522C287 487 291 462 296 446Z" fill="#C85F20"/>
+  <path d="M350 309L314 205L420 263L350 309Z" fill="#C85F20"/>
+  <path d="M591 282L687 210L660 326L591 282Z" fill="#C85F20"/>
+  <path d="M350 309L325 237L395 275L350 309Z" fill="#F5B642" opacity=".58"/>
+  <path d="M618 286L677 241L660 314L618 286Z" fill="#F5B642" opacity=".58"/>
+  <path d="M377 388C396 369 422 359 454 358C486 357 514 367 538 388" stroke="#803A19" stroke-width="14" stroke-linecap="round"/>
+  <path d="M401 418C410 409 422 409 431 418" stroke="#241813" stroke-width="10" stroke-linecap="round"/>
+  <path d="M558 418C567 409 579 409 588 418" stroke="#241813" stroke-width="10" stroke-linecap="round"/>
+  <path d="M492 434L473 464H513L492 434Z" fill="#241813"/>
+  <path d="M465 493C481 509 505 509 521 493" stroke="#241813" stroke-width="8" stroke-linecap="round"/>
+  <path d="M357 450C313 435 272 432 232 442" stroke="#803A19" stroke-width="8" stroke-linecap="round"/>
+  <path d="M358 482C311 481 270 489 234 508" stroke="#803A19" stroke-width="8" stroke-linecap="round"/>
+  <path d="M628 450C671 435 713 432 753 442" stroke="#803A19" stroke-width="8" stroke-linecap="round"/>
+  <path d="M627 482C674 481 715 489 751 508" stroke="#803A19" stroke-width="8" stroke-linecap="round"/>
+  <path d="M389 292C413 311 454 323 510 327" stroke="#F5B642" stroke-width="15" stroke-linecap="round" opacity=".55"/>
+  <path d="M357 345C416 379 491 391 584 379" stroke="#F5B642" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+  <path d="M344 553C403 580 488 590 599 578" stroke="#803A19" stroke-width="12" stroke-linecap="round" opacity=".3"/>
+  <path d="M634 593C724 575 799 588 859 631C903 663 933 658 950 616C962 587 949 559 918 550C877 538 845 557 820 608" stroke="#C85F20" stroke-width="36" stroke-linecap="round"/>
+  <path d="M635 593C724 575 799 588 859 631C903 663 933 658 950 616" stroke="#F5B642" stroke-width="10" stroke-linecap="round" opacity=".42"/>
+  <ellipse cx="439" cy="422" rx="13" ry="17" fill="#241813"/>
+  <ellipse cx="575" cy="422" rx="13" ry="17" fill="#241813"/>
+  <circle cx="444" cy="416" r="4" fill="#FFF8EA"/>
+  <circle cx="580" cy="416" r="4" fill="#FFF8EA"/>
+  <path d="M274 634C284 592 316 572 370 574" stroke="#803A19" stroke-width="24" stroke-linecap="round"/>
+  <path d="M502 637C513 599 545 580 598 582" stroke="#803A19" stroke-width="24" stroke-linecap="round"/>
+</svg>
